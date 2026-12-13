@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jeb Farneth</title>
-  <meta name="description" content="Research on AI and e-discovery: how collection choices and AI review shape the evidence legal teams find.">
+  <meta name="description" content="Finance and AI: private-credit data, valuation models and research built from primary filings.">
   <meta property="og:title" content="Jeb Farneth">
-  <meta property="og:description" content="Research on AI and e-discovery: how collection choices and AI review shape the evidence legal teams find.">
+  <meta property="og:description" content="Finance and AI: private-credit data, valuation models and research built from primary filings.">
   <meta property="og:image" content="https://jebfarneth.com/og-image.png">
   <meta property="og:url" content="https://jebfarneth.com">
   <meta property="og:type" content="website">
@@ -285,9 +285,9 @@
     <nav class="site-nav" aria-label="Main navigation">
       <ul>
         <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#publications">Publications</a></li>
-        <li><a href="#projects">Projects</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -299,7 +299,7 @@
       <img class="hero-photo" src="/graduation.jpg" alt="Jeb Farneth in a red graduation gown beside stone columns at SUNY Cortland" width="4000" height="6000" fetchpriority="high" decoding="async">
       <div class="hero-content">
         <h1>Jeb Farneth</h1>
-        <p class="tagline">Research on AI and e-discovery: how collection choices and AI review shape the evidence legal teams find.</p>
+        <p class="tagline">Finance and AI: private-credit data, valuation models and research built from primary filings.</p>
         <p class="affiliation">M.S. Business Analytics, Fordham Gabelli · New York</p>
       </div>
     </div>
@@ -311,11 +311,50 @@
           <h2 id="about-heading">About</h2>
         </div>
         <div class="about-copy">
-          <p>I'm a master's student in business analytics at Fordham Gabelli. My research is on AI and e-discovery; my paper on custodian selection bias is under review at <em>Artificial Intelligence and Law</em>.</p>
+          <p>I'm a master's student in business analytics at Fordham Gabelli. I build finance work from primary SEC filings: a database of 95,947 private-credit holdings across seven BDCs, and a DCF valuation of Planet Fitness. My research on AI and e-discovery is under review at <em>Artificial Intelligence and Law</em>.</p>
           <p>I founded Buttonwood Markets, an AI equity-research product with 40+ paying customers, where I built automated checks on AI-generated output, usage and cost tracking, and release audits.</p>
           <p>Before graduate school, I abstracted commercial leases and ran tenant billing for three mall properties, and worked in consumer-finance sales.</p>
           <p class="interests">Outside of work: old maps, Roman history, and the Buffalo Bills.</p>
         </div>
+      </section>
+
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="section-header">
+          <p class="eyebrow">Applied work</p>
+          <h2 id="projects-heading">Projects</h2>
+        </div>
+        <article class="entry" aria-labelledby="bdc-title">
+          <div class="entry-heading">
+            <h3 id="bdc-title"><a href="https://github.com/jebfarneth/bdc-private-credit-holdings">BDC Private-Credit Holdings Database <span class="outbound" aria-hidden="true">↗</span></a></h3>
+            <p class="entry-date"><time datetime="2026-11">Nov 2026</time></p>
+          </div>
+          <p class="entry-meta">Private credit · Python, PostgreSQL, SEC EDGAR, inline XBRL</p>
+          <p class="entry-description">Extracts every holding from the schedules of investments of seven BDCs (Ares, Blackstone BCRED, Blue Owl, FS KKR, Golub, Main Street, Hercules) across 119 10-K and 10-Q filings: 95,947 holdings and $150.7B of fair value. Holdings reconcile to each filing's reported total in 114 of 119 filings, and 97.4% of 472,225 numeric cells match the filings' XBRL tags. Lenders agree on healthy loans (median gap 0.5 points of par) but split on stressed ones: in Q3 2025, FS KKR marked Peraton's second-lien loan at 88 while Blackstone and Blue Owl marked it at 60 and 59. First-lien spreads tightened 86 bp from Q3 2023 to Q3 2026.</p>
+        </article>
+        <article class="entry" aria-labelledby="dcf-title">
+          <div class="entry-heading">
+            <h3 id="dcf-title"><a href="https://github.com/jebfarneth/planet-fitness-dcf">Planet Fitness (PLNT) DCF Valuation <span class="outbound" aria-hidden="true">↗</span></a></h3>
+            <p class="entry-date"><time datetime="2026-11">Nov 2026</time></p>
+          </div>
+          <p class="entry-meta">Equity valuation · Excel, Python, comparable companies, reverse DCF</p>
+          <p class="entry-description">A 12-tab, fully formula-driven DCF built from SEC filings: club-level revenue build, a peer-relevered 7.96% WACC, perpetuity and exit-multiple terminal values, and an equity bridge covering $2.6B of securitized debt and a tax receivable agreement. Base case $76.93 per share against a $61.00 price, with a $59.40 Downside and $97.48 Upside. A reverse DCF shows the price implies 2.8% annual revenue growth. All 3,035 formulas match an independent Python rebuild.</p>
+        </article>
+        <article class="entry" aria-labelledby="buttonwood-title">
+          <div class="entry-heading">
+            <h3 id="buttonwood-title"><a href="https://buttonwoodmarkets.com">Buttonwood Markets <span class="outbound" aria-hidden="true">↗</span></a></h3>
+            <p class="entry-date"><time datetime="2026-03">Mar 2026</time>–present</p>
+          </div>
+          <p class="entry-meta">AI equity-research product · Founder &amp; Product Lead</p>
+          <p class="entry-description">Launched in four months; 40+ paying customers. Automated checks reject AI-written notes whose cited figures don't match source data; usage and cost tracked on every run; threat-modeled security review.</p>
+        </article>
+        <article class="entry" aria-labelledby="alpha-title">
+          <div class="entry-heading">
+            <h3 id="alpha-title"><a href="/alpha">Systematic Equity Research Platform <span class="outbound" aria-hidden="true">↗</span></a></h3>
+            <p class="entry-date"><time datetime="2026-05">May</time>–<time datetime="2026-06">Jun 2026</time></p>
+          </div>
+          <p class="entry-meta">Point-in-time equity research and machine learning</p>
+          <p class="entry-description">Six data sources in point-in-time snapshots; leakage-audited models; a documented no-go result.</p>
+        </article>
       </section>
 
       <section class="section" id="research" aria-labelledby="research-heading">
@@ -359,29 +398,6 @@
             </a>
           </li>
         </ul>
-      </section>
-
-      <section class="section" id="projects" aria-labelledby="projects-heading">
-        <div class="section-header">
-          <p class="eyebrow">Applied work</p>
-          <h2 id="projects-heading">Projects</h2>
-        </div>
-        <article class="entry" aria-labelledby="buttonwood-title">
-          <div class="entry-heading">
-            <h3 id="buttonwood-title"><a href="https://buttonwoodmarkets.com">Buttonwood Markets <span class="outbound" aria-hidden="true">↗</span></a></h3>
-            <p class="entry-date"><time datetime="2026-03">Mar 2026</time>–present</p>
-          </div>
-          <p class="entry-meta">AI equity-research product · Founder &amp; Product Lead</p>
-          <p class="entry-description">Launched in four months; 40+ paying customers. Automated checks reject AI-written notes whose cited figures don't match source data; usage and cost tracked on every run; threat-modeled security review.</p>
-        </article>
-        <article class="entry" aria-labelledby="alpha-title">
-          <div class="entry-heading">
-            <h3 id="alpha-title"><a href="/alpha">Alpha Capital <span class="outbound" aria-hidden="true">↗</span></a></h3>
-            <p class="entry-date"><time datetime="2026-05">May</time>–<time datetime="2026-06">Jun 2026</time></p>
-          </div>
-          <p class="entry-meta">Equity event-modeling research</p>
-          <p class="entry-description">Six data sources in point-in-time snapshots; leakage-audited models; a documented no-go result.</p>
-        </article>
       </section>
 
       <section class="section" id="education" aria-labelledby="education-heading">
