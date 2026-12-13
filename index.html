@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jeb Farneth</title>
-  <meta name="description" content="Finance and AI: private-credit data, valuation models and research built from primary filings.">
+  <meta name="description" content="I build software to trace financial claims back to filings and study how search tools shape the evidence lawyers find.">
   <meta property="og:title" content="Jeb Farneth">
-  <meta property="og:description" content="Finance and AI: private-credit data, valuation models and research built from primary filings.">
+  <meta property="og:description" content="I build software to trace financial claims back to filings and study how search tools shape the evidence lawyers find.">
   <meta property="og:image" content="https://jebfarneth.com/og-image.png">
   <meta property="og:url" content="https://jebfarneth.com">
   <meta property="og:type" content="website">
@@ -152,28 +152,13 @@
     .about-copy p:first-child { color: var(--text); }
     .about-copy .interests { margin-top: 28px; font-size: 13px; }
 
-    .research-stage {
-      display: grid;
-      grid-template-columns: 1.5fr 1fr;
-      gap: 64px;
-      padding: 48px;
-      border: 1px solid var(--rule);
-      border-radius: 20px;
-      background: var(--surface);
-    }
-    .research-stage h3 { max-width: 14ch; margin-bottom: 24px; font-size: clamp(30px, 3.5vw, 44px); line-height: 1.15; letter-spacing: -0.04em; }
-    .research-focus { color: var(--muted); font-size: 16px; }
-    .research-stats { display: grid; align-content: center; gap: 24px; }
-    .research-stats > div { display: flex; flex-direction: column; gap: 6px; padding-left: 28px; border-left: 1px solid #4a4b3f; }
-    .research-stats dt { color: var(--muted); font-size: 12px; }
-    .research-stats dd { order: -1; font-family: "Newsreader", "Iowan Old Style", Palatino, serif; font-size: 72px; line-height: 1; letter-spacing: -0.05em; }
     .research-next { display: grid; grid-template-columns: 1fr 2fr; gap: 32px; margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--rule); }
     .status { color: var(--accent); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
     .research-next h3 { margin-bottom: 10px; font-size: 20px; }
     .research-next p { color: var(--muted); font-size: 15px; }
 
-    .publication-list { margin: 0; padding: 0; list-style: none; }
-    .publication { display: block; padding: 32px 0; border-block: 1px solid var(--rule); text-decoration: none; }
+    .publication-list { scroll-margin-top: 120px; margin: 0; padding: 0; list-style: none; }
+    .publication { display: block; padding: 32px 0; border-top: 1px solid var(--rule); text-decoration: none; }
     .publication:hover { border-color: #68695a; }
     .publication-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 40px; }
     .publication h3 { max-width: 800px; font-size: 24px; }
@@ -189,6 +174,14 @@
     .entry-date { flex-shrink: 0; color: var(--muted); font-size: 12px; }
     .entry-meta { margin-top: 8px; color: var(--muted); font-size: 13px; }
     .entry-description { max-width: 800px; margin-top: 16px; color: var(--muted); font-size: 15px; line-height: 1.85; }
+    .comparison { max-width: 650px; margin: 24px 0 0; padding: 22px; background: var(--surface); border: 1px solid var(--rule); border-radius: 12px; font-size: 14px; }
+    .comparison figcaption { margin-bottom: 16px; font-weight: 600; }
+    .comparison figcaption span, .comparison p { display: block; font-size: 12px; font-weight: 400; color: var(--muted); }
+    .comparison div { display: grid; grid-template-columns: 6em minmax(0,1fr) 3em; align-items: center; gap: 8px; margin-block: 8px; font-size: 13px; }
+    .comparison i { height: 9px; background: var(--accent); }
+    .comparison strong { text-align: right; font-variant-numeric: tabular-nums; }
+    .comparison p { margin-top: 16px; }
+    #matching { scroll-margin-top: 120px; }
     .education-list { display: grid; gap: 32px; }
     .education-entry { padding-left: 24px; border-left: 2px solid #545546; }
     .education-entry h3 { font-size: 20px; }
@@ -231,11 +224,6 @@
       .section { padding-block: 72px; }
       .about-section { grid-template-columns: 1fr; gap: 28px; }
       .about-copy { font-size: 16px; }
-      .research-stage { grid-template-columns: 1fr; gap: 36px; padding: 32px; }
-      .research-stage h3 { max-width: 20ch; }
-      .research-stats { grid-template-columns: 1fr 1fr; gap: 16px; }
-      .research-stats > div { padding-left: 18px; }
-      .research-stats dd { font-size: 56px; }
       .research-next { grid-template-columns: 1fr; gap: 14px; }
       .publication-heading { gap: 24px; }
       .publication h3 { font-size: 21px; }
@@ -254,10 +242,6 @@
       h1 { font-size: clamp(52px, 15.5vw, 80px); }
       .affiliation { max-width: 290px; font-size: 11px; }
       .section-header { margin-bottom: 28px; }
-      .research-stage { padding: 28px 24px; border-radius: 16px; }
-      .research-stage h3 { font-size: 30px; }
-      .research-stats dd { font-size: 48px; }
-      .research-stats dt { font-size: 11px; }
       .publication h3 { font-size: 20px; }
       .publication-meta { font-size: 12px; }
       .contact-links { column-gap: 24px; }
@@ -269,8 +253,6 @@
       .monogram { padding-right: 14px; }
       .site-nav ul { column-gap: 12px; }
       .hero-content { padding-inline: 20px; }
-      .research-stage { padding-inline: 20px; }
-      .research-stats dd { font-size: 42px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -287,7 +269,7 @@
         <li><a href="#about">About</a></li>
         <li><a href="#projects">Projects</a></li>
         <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Publications</a></li>
+        <li><a href="#notes">Notes</a></li>
         <li><a href="#education">Education</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -299,7 +281,7 @@
       <img class="hero-photo" src="/graduation.jpg" alt="Jeb Farneth in a red graduation gown beside stone columns at SUNY Cortland" width="4000" height="6000" fetchpriority="high" decoding="async">
       <div class="hero-content">
         <h1>Jeb Farneth</h1>
-        <p class="tagline">Finance and AI: private-credit data, valuation models and research built from primary filings.</p>
+        <p class="tagline">I build software to trace financial claims back to filings and study how search tools shape the evidence lawyers find.</p>
         <p class="affiliation">M.S. Business Analytics, Fordham Gabelli · New York</p>
       </div>
     </div>
@@ -311,9 +293,9 @@
           <h2 id="about-heading">About</h2>
         </div>
         <div class="about-copy">
-          <p>I'm a master's student in business analytics at Fordham Gabelli. I build finance work from primary SEC filings: a database of 95,947 private-credit holdings across seven BDCs, and a DCF valuation of Planet Fitness. My research on AI and e-discovery is under review at <em>Artificial Intelligence and Law</em>.</p>
-          <p>I founded Buttonwood Markets, an AI equity-research product with 40+ paying customers, where I built automated checks on AI-generated output, usage and cost tracking, and release audits.</p>
-          <p>Before graduate school, I abstracted commercial leases and ran tenant billing for three mall properties, and worked in consumer-finance sales.</p>
+          <p>I'm studying business analytics at Fordham’s Gabelli School of Business. My work in finance and law starts with the same question. When software searches thousands of documents, how do we know what it missed?</p>
+          <p>At Buttonwood Markets, I built checks that compare figures in AI research notes with their sources. In my e-discovery research, I study what happens when relevant documents never reach the reviewer.</p>
+          <p>Before graduate school, I abstracted commercial leases, ran tenant billing for three mall properties, and worked in consumer finance.</p>
           <p class="interests">Outside of work: old maps, Roman history, and the Buffalo Bills.</p>
         </div>
       </section>
@@ -323,29 +305,27 @@
           <p class="eyebrow">Applied work</p>
           <h2 id="projects-heading">Projects</h2>
         </div>
-        <article class="entry" aria-labelledby="bdc-title">
-          <div class="entry-heading">
-            <h3 id="bdc-title"><a href="https://github.com/jebfarneth/bdc-private-credit-holdings">BDC Private-Credit Holdings Database <span class="outbound" aria-hidden="true">↗</span></a></h3>
-            <p class="entry-date"><time datetime="2026-11">Nov 2026</time></p>
-          </div>
-          <p class="entry-meta">Private credit · Python, PostgreSQL, SEC EDGAR, inline XBRL</p>
-          <p class="entry-description">Extracts every holding from the schedules of investments of seven BDCs (Ares, Blackstone BCRED, Blue Owl, FS KKR, Golub, Main Street, Hercules) across 119 10-K and 10-Q filings: 95,947 holdings and $150.7B of fair value. Holdings reconcile to each filing's reported total in 114 of 119 filings, and 97.4% of 472,225 numeric cells match the filings' XBRL tags. Lenders agree on healthy loans (median gap 0.5 points of par) but split on stressed ones: in Q3 2025, FS KKR marked Peraton's second-lien loan at 88 while Blackstone and Blue Owl marked it at 60 and 59. First-lien spreads tightened 86 bp from Q3 2023 to Q3 2026.</p>
-        </article>
-        <article class="entry" aria-labelledby="dcf-title">
-          <div class="entry-heading">
-            <h3 id="dcf-title"><a href="https://github.com/jebfarneth/planet-fitness-dcf">Planet Fitness (PLNT) DCF Valuation <span class="outbound" aria-hidden="true">↗</span></a></h3>
-            <p class="entry-date"><time datetime="2026-11">Nov 2026</time></p>
-          </div>
-          <p class="entry-meta">Equity valuation · Excel, Python, comparable companies, reverse DCF</p>
-          <p class="entry-description">A 12-tab, fully formula-driven DCF built from SEC filings: club-level revenue build, a peer-relevered 7.96% WACC, perpetuity and exit-multiple terminal values, and an equity bridge covering $2.6B of securitized debt and a tax receivable agreement. Base case $76.93 per share against a $61.00 price, with a $59.40 Downside and $97.48 Upside. A reverse DCF shows the price implies 2.8% annual revenue growth. All 3,035 formulas match an independent Python rebuild.</p>
-        </article>
         <article class="entry" aria-labelledby="buttonwood-title">
           <div class="entry-heading">
             <h3 id="buttonwood-title"><a href="https://buttonwoodmarkets.com">Buttonwood Markets <span class="outbound" aria-hidden="true">↗</span></a></h3>
             <p class="entry-date"><time datetime="2026-03">Mar 2026</time>–present</p>
           </div>
           <p class="entry-meta">AI equity-research product · Founder &amp; Product Lead</p>
-          <p class="entry-description">Launched in four months; 40+ paying customers. Automated checks reject AI-written notes whose cited figures don't match source data; usage and cost tracked on every run; threat-modeled security review.</p>
+          <p class="entry-description">I launched Buttonwood in four months and reached 40+ paying customers. The system rejects AI-written notes when cited figures disagree with the source data. It tracks usage and cost on every run.</p>
+        </article>
+        <article class="entry" aria-labelledby="bdc-title">
+          <div class="entry-heading">
+            <h3 id="bdc-title"><a href="https://github.com/jebfarneth/bdc-private-credit-holdings">BDC Private-Credit Holdings Database <span class="outbound" aria-hidden="true">↗</span></a></h3>
+            <p class="entry-date"><time datetime="2026-11">Nov 2026</time></p>
+          </div>
+          <p class="entry-meta">Private credit · Python, PostgreSQL, SEC EDGAR, inline XBRL</p>
+          <p class="entry-description">I extracted 95,947 holdings from 119 SEC filings across seven business development companies. I checked the results against reported totals and XBRL tags, then compared how lenders valued loans they appeared to share.</p>
+          <figure class="comparison">
+            <figcaption>Median gap between lenders’ valuations <span>Points per $100 of principal</span></figcaption>
+            <div><span>Stressed</span><i style="width:100%"></i><strong>3.06</strong></div>
+            <div><span>Other loans</span><i style="width:16.34%"></i><strong>0.50</strong></div>
+            <p>456 loan-quarters under tighter matching rules. <a href="#matching">How I matched loans</a></p>
+          </figure>
         </article>
         <article class="entry" aria-labelledby="alpha-title">
           <div class="entry-heading">
@@ -353,51 +333,60 @@
             <p class="entry-date"><time datetime="2026-05">May</time>–<time datetime="2026-06">Jun 2026</time></p>
           </div>
           <p class="entry-meta">Point-in-time equity research and machine learning</p>
-          <p class="entry-description">Six data sources in point-in-time snapshots; leakage-audited models; a documented no-go result.</p>
+          <p class="entry-description">I combined six data sources into snapshots of what was known on each date. After testing for data leakage and accounting for trading costs, I decided against deploying the strategy.</p>
+        </article>
+        <article class="entry" aria-labelledby="dcf-title">
+          <div class="entry-heading">
+            <h3 id="dcf-title"><a href="https://github.com/jebfarneth/planet-fitness-dcf">Planet Fitness (PLNT) DCF Valuation <span class="outbound" aria-hidden="true">↗</span></a></h3>
+            <p class="entry-date"><time datetime="2026-11">Nov 2026</time></p>
+          </div>
+          <p class="entry-meta">Equity valuation · Excel, Python, comparable companies, reverse DCF</p>
+          <p class="entry-description">I built a 12-tab valuation from SEC filings and independently reproduced all 3,035 formulas in Python. A reverse valuation asks how fast revenue would need to grow to justify the share price.</p>
         </article>
       </section>
 
       <section class="section" id="research" aria-labelledby="research-heading">
         <div class="section-header">
           <p class="eyebrow">Focus</p>
-          <h2 id="research-heading">Research</h2>
+          <h2 id="research-heading">Research and papers</h2>
         </div>
-        <div class="research-stage">
-          <div>
-            <h3>Collection choices shape the evidence.</h3>
-            <p class="research-focus">Whose mailboxes get collected in discovery determines what evidence a review can find. My work measures how much.</p>
-          </div>
-          <dl class="research-stats">
-            <div><dt>Mailboxes per collection</dt><dd>25</dd></div>
-            <div><dt>Custodian sets rebuilt</dt><dd>1,219</dd></div>
-          </dl>
-        </div>
-        <article class="research-next" aria-labelledby="review-title">
-          <span class="status">In progress</span>
-          <div>
-            <h3 id="review-title">AI document review</h3>
-            <p>Evaluating large language models on document review against TREC Legal Track expert relevance judgments.</p>
-          </div>
-        </article>
-      </section>
-
-      <section class="section" id="publications" aria-labelledby="publications-heading">
-        <div class="section-header">
-          <p class="eyebrow">Selected work</p>
-          <h2 id="publications-heading">Publications</h2>
-        </div>
-        <ul class="publication-list">
+        <ul class="publication-list" id="publications">
           <li>
             <a class="publication" href="https://ssrn.com/abstract=7630079" aria-labelledby="paper-title" aria-describedby="paper-meta paper-summary">
               <div class="publication-heading">
                 <h3 id="paper-title">Custodian Selection Bias in E-Discovery: NLP and Network Analysis of the Enron Email Benchmark</h3>
                 <span class="outbound" aria-hidden="true">↗</span>
               </div>
-              <p class="publication-meta" id="paper-meta">Sole author · Under review, <em>Artificial Intelligence and Law</em> · SSRN, <time datetime="2026-10">October 2026</time></p>
-              <p class="publication-summary" id="paper-summary">Rebuilds the Enron collection from 1,219 different sets of custodians; which 25 mailboxes are collected moves accuracy by up to 16.8 points, 6.2 times the gap between leading methods.</p>
+              <p class="publication-meta" id="paper-meta">Sole author · Under peer review at <em>Artificial Intelligence and Law</em> (Springer) · SSRN preprint, <time datetime="2026-10">October 2026</time></p>
+              <p class="publication-summary" id="paper-summary">Which 25 mailboxes get collected? Across 1,219 versions of the Enron collection, that choice moved accuracy by up to 16.8 points, 6.2 times the gap between leading methods.</p>
             </a>
           </li>
         </ul>
+        <article class="research-next">
+          <span class="status">Analysis in progress</span>
+          <div>
+            <h3>AI document review</h3>
+            <p>I’m comparing 12 language models against expert judgments from the TREC 2010 Legal Track. Ten models reviewed all 1,000 document–topic pairs and two reviewed a subset of 300.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="section" id="notes" aria-labelledby="notes-heading">
+        <div class="section-header">
+          <p class="eyebrow">Methods</p>
+          <h2 id="notes-heading">Technical notes</h2>
+        </div>
+        <article class="entry" id="matching">
+          <h3>When do two lenders hold the same loan?</h3>
+          <p class="entry-description">In one quarter, three lenders valued Peraton debt at roughly 88, 60 and 59 cents on the dollar. The borrower, seniority and maturity month matched. But the first lender reported two rows with different interest spreads. Combining them could make a difference between loan terms look like a disagreement about value.</p>
+          <p class="entry-description">I repeated the comparison using one row per lender, the same lien type and spreads within 25 basis points. Of 1,655 loan-quarters, 456 remained. The median gap for stressed loans fell from 4.32 to 3.06 points. I classified a loan as stressed if any lender valued it below 90 cents on the dollar. The gap persisted, though stricter rules also changed which loans qualified.</p>
+          <p class="entry-description"><a href="https://github.com/jebfarneth/bdc-private-credit-holdings/blob/main/analysis/results_match_sensitivity.md">View all four matching rules and results ↗</a></p>
+        </article>
+        <article class="entry">
+          <h3>Can a search engine recover a missing legal citation?</h3>
+          <p class="entry-description">I tested 300 queries against 105,077 federal cases from the CLERC benchmark. Given the words around a missing citation, keyword search (BM25) found the cited case in the first ten results 34.7% of the time. Combining keyword search with a fine-tuned embedding model raised that to 39.7%.</p>
+          <p class="entry-description">The combined search found 28 citations that BM25 missed, but lost 13 that BM25 found. Adding a second model to reorder the results lowered the hit rate to 31.3%. I’d want to inspect those lost cases before adding that step to a search tool.</p>
+        </article>
       </section>
 
       <section class="section" id="education" aria-labelledby="education-heading">

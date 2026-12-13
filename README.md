@@ -1,6 +1,6 @@
 # jebfarneth.com
 
-A dark, single-page academic site focused on AI and e-discovery, with a full-screen graduation portrait and floating navigation. The page includes About, Research, Publications, Projects, Education, and Contact.
+A dark, single-page academic site about financial software and legal research, with a full-screen graduation portrait and floating navigation. The page includes About, Projects, Research, Technical notes, Education, and Contact.
 
 `index.html` contains the HTML, CSS, and a small script for section reveals and the current navigation state. Content and links also work without JavaScript; reduced-motion preferences disable animated reveals and smooth scrolling. There is no build step. The site uses Inter for body text and Newsreader for the name, with system font fallbacks, and is hosted on AWS S3 + CloudFront. Existing `/alpha` and `/enron` pages are separate and remain in place.
 
